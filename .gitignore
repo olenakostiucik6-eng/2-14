@@ -29,3 +29,14 @@ dev-dist
 !.env.example
 .dev.vars*
 .wrangler/
+# Local authentication lab data
+node_modules/
+dist/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.sqlite
+*.sqlite3
